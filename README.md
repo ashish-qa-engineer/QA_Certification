@@ -1,2 +1,4 @@
 # QA_Certification
-Adding my certification in the certification section.
+Professional Certifications
+
+Welcome to my professional certifications repository.
